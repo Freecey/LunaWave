@@ -1,0 +1,8 @@
+numpy
+matplotlib
+scipy
+Pillow
+rich
+click
+pytest
+librosa
